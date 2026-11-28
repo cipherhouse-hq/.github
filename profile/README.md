@@ -15,5 +15,5 @@ Crypto markets, onchain data, risk tools & alpha.
 
 | Kit | Gumroad | Direct USDC |
 | --- | --- | --- |
-| TokenGuard Pre-Trade Bot Guard Kit | [$29](https://playmaster72.gumroad.com/l/tokenguard-scanner) | [29 USDC](https://cipherhouse-hq.github.io/tokenguard-scanner/#checkout) |
+| TokenGuard Pre-Trade Bot Guard Kit | [$29](https://playmaster72.gumroad.com/l/tokenguard-scanner) | [29 USDC](https://cipherhouse-hq.github.io/tokenguard-scanner/#recipient) |
 | Crypto Alpha Scanner Pro Alert Bot Kit | [$19](https://playmaster72.gumroad.com/l/crypto-alpha-scanner) | [19 USDC](https://cipherhouse-hq.github.io/crypto-alpha-scanner/#pro-kit) |
